@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: fct_orders
+    description: One row per order. Incremental merge on order_id.
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: order_revenue
+        tests: [not_null]
+  - name: dim_customers
+    description: One row per customer with lifetime revenue (completed orders only).
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
