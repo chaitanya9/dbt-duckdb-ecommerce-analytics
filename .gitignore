@@ -1,0 +1,10 @@
+__pycache__/
+*.duckdb
+*.sqlite
+target/
+dbt_packages/
+logs/
+data/
+.venv/
+.user.yml
+profiles.yml

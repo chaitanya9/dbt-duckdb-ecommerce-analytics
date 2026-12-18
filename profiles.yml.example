@@ -1,0 +1,8 @@
+# Copy to ~/.dbt/profiles.yml  (DuckDB local; swap type: snowflake + account/warehouse for Snowflake)
+ecommerce_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ecommerce.duckdb
+      threads: 4

@@ -1,0 +1,2 @@
+dbt-duckdb>=1.8
+# For Snowflake instead: dbt-snowflake>=1.8
